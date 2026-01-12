@@ -4,29 +4,52 @@
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="nvHr4loYfp1iafOXwfdB-2" parent="1" style="ellipse;shape=cloud;whiteSpace=wrap;html=1;" value="" vertex="1">
+        <mxCell id="nvHr4loYfp1iafOXwfdB-2" parent="1" style="ellipse;shape=cloud;whiteSpace=wrap;html=1;" value="провайдер&amp;nbsp;&lt;div&gt;skynet&lt;/div&gt;" vertex="1">
           <mxGeometry height="80" width="120" x="380" y="140" as="geometry" />
         </mxCell>
-        <mxCell id="nvHr4loYfp1iafOXwfdB-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
-          <mxGeometry height="60" width="120" x="170" y="380" as="geometry" />
+        <mxCell id="7Ejmx2LN84cWjZziN4hq-1" parent="1" style="sketch=0;html=1;pointerEvents=1;dashed=0;fillColor=#036897;strokeColor=#ffffff;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;shape=mxgraph.cisco.computers_and_peripherals.pc;" value="10.24.0.175" vertex="1">
+          <mxGeometry height="70" width="78" x="180" y="460" as="geometry" />
         </mxCell>
-        <mxCell id="nvHr4loYfp1iafOXwfdB-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
-          <mxGeometry height="60" width="120" x="560" y="380" as="geometry" />
-        </mxCell>
-        <mxCell id="nvHr4loYfp1iafOXwfdB-5" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;rounded=0;" target="nvHr4loYfp1iafOXwfdB-2" value="">
-          <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <Array as="points">
-              <mxPoint x="220" y="390" />
-              <mxPoint x="200" y="210" />
-              <mxPoint x="410" y="170" />
-            </Array>
-            <mxPoint x="220" y="370" as="sourcePoint" />
-            <mxPoint x="430" y="390" as="targetPoint" />
+        <mxCell id="7Ejmx2LN84cWjZziN4hq-11" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="7Ejmx2LN84cWjZziN4hq-1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="414" y="423.5" as="sourcePoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="nvHr4loYfp1iafOXwfdB-6" connectable="0" parent="nvHr4loYfp1iafOXwfdB-5" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Text" vertex="1">
-          <mxGeometry relative="1" x="0.8863" y="3" as="geometry">
-            <mxPoint as="offset" />
+        <mxCell id="7Ejmx2LN84cWjZziN4hq-12" connectable="0" parent="7Ejmx2LN84cWjZziN4hq-11" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="витая пара" vertex="1">
+          <mxGeometry relative="1" x="-0.0065" as="geometry">
+            <mxPoint y="-13" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="7Ejmx2LN84cWjZziN4hq-3" parent="1" style="sketch=0;html=1;pointerEvents=1;dashed=0;fillColor=#036897;strokeColor=#ffffff;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;shape=mxgraph.cisco.computers_and_peripherals.laptop;" value="10.24.0.176" vertex="1">
+          <mxGeometry height="61" width="90" x="630" y="465" as="geometry" />
+        </mxCell>
+        <mxCell id="7Ejmx2LN84cWjZziN4hq-4" edge="1" parent="1" source="nvHr4loYfp1iafOXwfdB-2" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=0.988;exitDx=0;exitDy=0;exitPerimeter=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="380" y="440" as="sourcePoint" />
+            <mxPoint x="451.67465518927906" y="410" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="7Ejmx2LN84cWjZziN4hq-5" parent="1" style="image;html=1;image=img/lib/clip_art/computers/MacBook_128x128.png" value="10.24.0.177" vertex="1">
+          <mxGeometry height="80" width="80" x="430" y="585" as="geometry" />
+        </mxCell>
+        <mxCell id="7Ejmx2LN84cWjZziN4hq-8" edge="1" parent="1" source="7Ejmx2LN84cWjZziN4hq-3" style="endArrow=none;dashed=1;html=1;dashPattern=1 3;strokeWidth=2;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="390" y="330" as="sourcePoint" />
+            <mxPoint x="491" y="435.9584269662921" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="7Ejmx2LN84cWjZziN4hq-9" connectable="0" parent="7Ejmx2LN84cWjZziN4hq-8" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="wi-fi" vertex="1">
+          <mxGeometry relative="1" x="-0.2988" y="1" as="geometry">
+            <mxPoint y="-16" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="7Ejmx2LN84cWjZziN4hq-13" parent="1" style="strokeColor=#ffffff;sketch=0;html=1;pointerEvents=1;dashed=0;fillColor=#036897;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;shape=mxgraph.cisco.routers.wireless_router;" value="" vertex="1">
+          <mxGeometry height="77" width="78" x="414" y="383" as="geometry" />
+        </mxCell>
+        <mxCell id="7Ejmx2LN84cWjZziN4hq-14" edge="1" parent="1" source="7Ejmx2LN84cWjZziN4hq-5" style="endArrow=none;dashed=1;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="390" y="430" as="sourcePoint" />
+            <mxPoint x="450" y="460" as="targetPoint" />
           </mxGeometry>
         </mxCell>
       </root>
